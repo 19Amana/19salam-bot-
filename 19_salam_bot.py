@@ -1,12 +1,6 @@
 import requests
 import time
 import os
-
-# ==========================================
-# 19 SALAM BOT - LOGO + LIVE + DOWNLOADER
-# Amfani da requests kaɗai - Ba a buƙatar python-telegram-bot
-# ==========================================
-
 TOKEN = "BOT_TOKEN = os.getenv("BOT_TOKEN")"
 BASE = f"https://api.telegram.org/bot{TOKEN}"
 SPORTS = "https://www.thesportsdb.com/api/v1/json/3"
