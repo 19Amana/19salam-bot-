@@ -7,7 +7,7 @@ import os
 # Amfani da requests kaɗai - Ba a buƙatar python-telegram-bot
 # ==========================================
 
-TOKEN = "9001620471:AAEvSz4W4GdGu4LDiV2kFP6O_18fdx_XKvg"
+TOKEN = "BOT_TOKEN = os.getenv("BOT_TOKEN")"
 BASE = f"https://api.telegram.org/bot{TOKEN}"
 SPORTS = "https://www.thesportsdb.com/api/v1/json/3"
 
